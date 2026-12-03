@@ -3,7 +3,7 @@ description: "Runs Ruff for linting and formatting checks"
 
 inputs:
   python_target_version:
-    description: "Target Python version for Ruff checks (e.g. 3.9, 3.10)"
+    description: "Target Python version for Ruff checks (e.g. 3.11, 3.12)"
     required: false
     default: "3.11"
 
