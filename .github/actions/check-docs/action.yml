@@ -3,7 +3,7 @@ description: "Checks that the make docs command runs without errors"
 
 inputs:
   python_version:
-    description: "Target Python version for documentation checks (e.g. 3.9, 3.10)"
+    description: "Target Python version for documentation checks (e.g. 3.11, 3.12)"
     required: false
     default: "3.11"
 

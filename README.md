@@ -167,7 +167,7 @@ The `dependency-vulnerability-check.yml` workflow performs the following steps:
 
 **Parameters:**
 
-- `python_version`: Python version to use (default: "3.9")
+- `python_version`: Python version to use (default: "3.12")
 - `working_directory`: Working directory for monorepo projects (default: ".")
 - `pip_audit_version`: Specific version of pip-audit to use (defaults to latest)
 - `use_private_pypi`: Whether to use the private GSP PyPI server (default: true). Requires `PRIVATE_PYPI_PASSWORD` secret when enabled.

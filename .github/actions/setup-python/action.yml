@@ -20,12 +20,12 @@ inputs:
     default: "3.11"
     # Examples:
     # - Single version:
-    #   python_version: "3.9"
+    #   python_version: "3.12"
     # - Multiple versions (last one is default):
     #   python_version: |
+    #     3.13
+    #     3.12
     #     3.11
-    #     3.10
-    #     3.9
 
   install_deps:
     description: "Whether to install project dependencies"
