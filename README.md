@@ -197,7 +197,7 @@ on:
 
 jobs:
   docs:
-    uses: gold-standard-phantoms/github-actions/.github/workflows/deploy-docs.yml@v0.6.0
+    uses: gold-standard-phantoms/github-actions/.github/workflows/deploy-docs.yml@v0.6.1
     with:
       project: veriflux-core
     secrets:
@@ -243,7 +243,7 @@ on:
 
 jobs:
   docs:
-    uses: gold-standard-phantoms/github-actions/.github/workflows/deploy-docs.yml@v0.6.0
+    uses: gold-standard-phantoms/github-actions/.github/workflows/deploy-docs.yml@v0.6.1
     with:
       project: qmri
     secrets:
@@ -254,7 +254,7 @@ jobs:
     # Pages holds one version: deploy main (or use startsWith(github.ref, 'refs/tags/v')
     # to deploy releases only).
     if: github.ref == 'refs/heads/main'
-    uses: gold-standard-phantoms/github-actions/.github/workflows/deploy-pages.yml@v0.6.0
+    uses: gold-standard-phantoms/github-actions/.github/workflows/deploy-pages.yml@v0.6.1
     permissions:
       contents: read
       pages: write
