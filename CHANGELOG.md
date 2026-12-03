@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.6.1] - 2026-12-03
+
+### 🐛 Bug Fixes
+
+- Build the package with the caller's Python version
+- Default to Python 3.12 instead of end-of-life 3.9
+
+### 📚 Documentation
+
+- Publish this repository's documentation to the docs server
+- Explain the github-pages environment branch rule for deploy-pages
+
+### ⚙️ Miscellaneous Tasks
+
+- Make Tom the sole code owner
+
 ## [0.6.0] - 2026-11-17
 
 ### 🚀 Features
